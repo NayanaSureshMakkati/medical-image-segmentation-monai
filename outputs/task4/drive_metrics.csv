@@ -1,0 +1,2 @@
+,Dice,Precision,Recall,F1,ROC-AUC,PR-AUC
+Baseline UNet,0.1686,0.0922,0.9827,0.1686,0.6868,0.1432
